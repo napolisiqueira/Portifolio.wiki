@@ -3,7 +3,7 @@
 Esta é a documentação oficial do projeto **Site/Portifólio**, desenvolvido utilizando o framework **Django**.
 
 ## 🚀 Sobre o Projeto
-[Escreva um parágrafo breve sobre a proposta do projeto. Qual problema ele resolve? Qual o seu objetivo principal?]
+Fiz esse site como meu primeiro projeto real que fiz do inicio até o lançamento em produção. Meu portifólio serve como uma porta de entrada a mais para me conhecer e analisar meu conhecimento. Dentro site postarei alguns artigos, meus principais projetos assim como meus meios de contato.
 
 ---
 
